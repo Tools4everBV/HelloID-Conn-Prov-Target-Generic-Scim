@@ -114,7 +114,7 @@ function ConvertTo-HelloIDAccountObject {
 
         # Making sure only fieldMapping fields are imported
         $helloidAccountObject = [PSCustomObject]@{}
-        foreach ($property in $actionContext.Data.PSObject.Properties) {
+        foreach ($property in $outputContext.Data.PSObject.Properties) {
             switch($property.Name){
                 'Id'                    { $helloidAccountObject | Add-Member -NotePropertyName $property.Name -NotePropertyValue $AccountObject.id}
                 'EmailAddress'          { $helloidAccountObject | Add-Member -NotePropertyName $property.Name -NotePropertyValue $AccountObject.emails.value}
