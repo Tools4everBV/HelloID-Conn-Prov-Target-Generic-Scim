@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
 
+## [2.1.2] - 2026-12-18
+
+### Changed
+
+- Fixed create.ps1 so fields mapped to 'none' are included in the returned account data
+
 ## [2.1.1] - 2025-12-12
 
 ### Changed
